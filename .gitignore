@@ -1,0 +1,9 @@
+*.zip
+_renders/
+__pycache__/
+*.blend
+*.blend1
+.env
+*.pem
+*.key
+credentials.json
