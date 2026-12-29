@@ -1,0 +1,9 @@
+{
+  "id": "menu_bg",
+  "name": "Картинка главного меню",
+  "version": "1.0",
+  "author": "Age of Tree",
+  "description": "Показывает картинку поверх 3D-фона главного меню.",
+  "api": 2,
+  "menu_background": "ui/menu_bg.png"
+}
